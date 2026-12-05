@@ -30,4 +30,6 @@ jobs:
         context: .
         platforms: linux/amd64,linux/arm64
         push: true
-        tags: 7eventy7/discodrome:${{ github.ref_name }},7eventy7/discodrome:latest
+        tags: |
+          johannes2070/discodrome:${{ github.ref_name }}
+          johannes2070/discodrome:latest
