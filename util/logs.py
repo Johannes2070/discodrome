@@ -73,7 +73,7 @@ def setup_logging(main_log_level: int=logging.INFO, file_log_level: int=logging.
 
     file_max_size = 10 * 1024 * 1024 # 10mb
 
-    file_handler = logging.handlers.RotatingFileHandler(filename='bot.log', encoding='utf-8', maxBytes=file_max_size, backupCount=1)
+    file_handler = logging.handlers.RotatingFileHandler(filename='/home/container/bot.log', encoding='utf-8', maxBytes=file_max_size, backupCount=1)
     file_handler.setLevel(file_log_level)
     file_handler.setFormatter(formatter)
 
